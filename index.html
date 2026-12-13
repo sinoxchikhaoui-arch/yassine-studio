@@ -50,86 +50,16 @@
 
 <section class="quartier" id="quartier">
   <div class="tete">
-    <h2>Bienvenue dans mon quartier</h2>
-    <p>Chaque bâtiment est un commerce pour qui j'ai imaginé un site. Touche un bâtiment pour voir son site monter.</p>
+    <h2>La roulette de mon quartier</h2>
+    <p>Chaque bâtiment est un vrai commerce pour qui j'ai fait un site. Fais tourner la roue (ou glisse-la avec le doigt) et regarde sur quel site elle s'arrête.</p>
   </div>
-  <div class="rue" id="rue">
-    <div class="lots" id="lots">
-
-      <div class="lot" tabindex="0" role="button" aria-expanded="false" aria-label="Baggli, glacier : voir le site">
-        <div class="ecran"><img src="img/baggli.webp" alt="Site du glacier Baggli" width="800" height="450" loading="lazy"><a href="https://sinoxchikhaoui-arch.github.io/baggli-glacier/" target="_blank" rel="noopener">Ouvrir le site<span aria-hidden="true">↗</span></a></div>
-        <p class="indication">Touche-moi 🍦</p>
-        <div class="batiment"><svg viewBox="0 0 200 260" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-          <circle cx="100" cy="58" r="26" fill="#f3e2c7"/><circle cx="84" cy="44" r="17" fill="#f6b7a8"/><circle cx="116" cy="44" r="17" fill="#c98a5b"/>
-          <path d="M70 70h60l-30 50z" fill="#d9a05b"/><path d="M80 78l30 30M95 75l25 25M120 78l-30 30M105 75l-25 25" stroke="#b57a3c" stroke-width="2"/>
-          <rect x="34" y="132" width="132" height="128" fill="#f6dccf"/>
-          <rect x="34" y="132" width="132" height="10" fill="#e8c4b4"/>
-          <path d="M28 118h144v18H28z" fill="#fff4ea"/>
-          <path d="M28 118h18v18H28zM64 118h18v18H64zM100 118h18v18h-18zM136 118h18v18h-18z" fill="#e2583e"/>
-          <path d="M28 136q9 10 18 0q9 10 18 0q9 10 18 0q9 10 18 0q9 10 18 0q9 10 18 0q9 10 18 0q9 10 18 0" fill="#fff4ea"/>
-          <rect x="48" y="158" width="62" height="48" rx="4" fill="#3a2a4a"/><rect x="48" y="158" width="62" height="48" rx="4" fill="#ffd9a8" opacity=".35"/>
-          <rect x="122" y="168" width="32" height="92" rx="3" fill="#c98b6b"/><circle cx="147" cy="216" r="2.5" fill="#f6dccf"/>
-          <rect x="60" y="212" width="40" height="8" rx="2" fill="#e2583e"/>
-        </svg></div>
-        <div class="plaque"><b>Baggli</b><span>Glacier · Casablanca</span></div>
-      </div>
-
-      <div class="lot" tabindex="0" role="button" aria-expanded="false" aria-label="Chickpeas, resto libanais : voir le site">
-        <div class="ecran"><img src="img/chickpeas.webp" alt="Site du restaurant Chickpeas" width="800" height="450" loading="lazy"><a href="https://sinoxchikhaoui-arch.github.io/chickpeas/" target="_blank" rel="noopener">Ouvrir le site<span aria-hidden="true">↗</span></a></div>
-        <p class="indication">Touche-moi 🥙</p>
-        <div class="batiment"><svg viewBox="0 0 200 260" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-          <defs><filter id="neon" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
-          <path d="M84 40q16-24 32 0z" fill="#2d5a43"/><rect x="96" y="22" width="8" height="10" fill="#ffcf8a"/>
-          <rect x="28" y="40" width="144" height="220" fill="#1f3b2d"/>
-          <rect x="28" y="40" width="144" height="8" fill="#2d5a43"/>
-          <g fill="#ffcf8a"><rect x="46" y="62" width="26" height="34" rx="13"/><rect x="87" y="62" width="26" height="34" rx="13"/><rect x="128" y="62" width="26" height="34" rx="13"/></g>
-          <g fill="#ffcf8a" opacity=".55"><rect x="46" y="110" width="26" height="34" rx="13"/><rect x="128" y="110" width="26" height="34" rx="13"/></g>
-          <text x="100" y="176" text-anchor="middle" font-family="DM Serif Display,serif" font-size="24" fill="none" stroke="#ffcf8a" stroke-width="1.2" filter="url(#neon)">Chickpeas</text>
-          <path d="M74 260v-42a26 26 0 0 1 52 0v42z" fill="#0f2219"/><path d="M80 260v-40a20 20 0 0 1 40 0v40z" fill="#ffcf8a" opacity=".3"/>
-          <rect x="34" y="200" width="30" height="34" fill="#2d5a43"/><rect x="136" y="200" width="30" height="34" fill="#2d5a43"/>
-        </svg></div>
-        <div class="plaque"><b>Chickpeas</b><span>Resto libanais · Bouskoura</span></div>
-      </div>
-
-      <div class="lot" tabindex="0" role="button" aria-expanded="false" aria-label="Villa Nakhla, immobilier : voir le site">
-        <div class="ecran"><img src="img/villa-nakhla.webp" alt="Site immobilier Villa Nakhla" width="800" height="450" loading="lazy"><a href="https://sinoxchikhaoui-arch.github.io/villa-nakhla/" target="_blank" rel="noopener">Ouvrir le site<span aria-hidden="true">↗</span></a></div>
-        <p class="indication">Touche-moi 🏡</p>
-        <div class="batiment"><svg viewBox="0 0 200 260" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-          <path d="M30 260V150q4-6 0-12" stroke="#7a5233" stroke-width="7" fill="none" stroke-linecap="round"/>
-          <g fill="#3f8f5a"><path d="M30 134q-26-6-34 12q18-12 34-8z"/><path d="M30 134q24-10 36 6q-20-8-36-2z"/><path d="M30 134q-8-24-26-26q14 10 22 28z"/><path d="M30 134q6-26 26-28q-16 10-22 30z"/></g>
-          <path d="M44 150h146v110H44z" fill="#f4efe6"/>
-          <path d="M44 150h146v8H44z" fill="#e4dccd"/>
-          <g fill="#f4efe6"><rect x="44" y="140" width="12" height="10"/><rect x="68" y="140" width="12" height="10"/><rect x="92" y="140" width="12" height="10"/><rect x="116" y="140" width="12" height="10"/><rect x="140" y="140" width="12" height="10"/><rect x="164" y="140" width="12" height="10"/></g>
-          <g fill="#2e3ca8"><path d="M60 236v-34a14 14 0 0 1 28 0v34z"/><path d="M104 236v-34a14 14 0 0 1 28 0v34z"/><path d="M148 236v-34a14 14 0 0 1 28 0v34z"/></g>
-          <path d="M64 236v-32a10 10 0 0 1 20 0v32z" fill="#ffd9a8" opacity=".5"/>
-          <rect x="44" y="236" width="146" height="24" fill="#5ec8d8"/><path d="M50 246q8-4 16 0t16 0t16 0t16 0t16 0t16 0t16 0t16 0" stroke="#fff" stroke-width="2" fill="none" opacity=".7"/>
-        </svg></div>
-        <div class="plaque"><b>Villa Nakhla</b><span>Immobilier · visite 3D</span></div>
-      </div>
-
-      <div class="lot" tabindex="0" role="button" aria-expanded="false" aria-label="École Chems : voir le site">
-        <div class="ecran"><img src="img/ecole-chems.webp" alt="Site du groupe scolaire Chems" width="800" height="450" loading="lazy"><a href="https://sinoxchikhaoui-arch.github.io/ecole-chems/" target="_blank" rel="noopener">Ouvrir le site<span aria-hidden="true">↗</span></a></div>
-        <p class="indication">Touche-moi 🏫</p>
-        <div class="batiment"><svg viewBox="0 0 200 260" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
-          <g stroke="#ffd45c" stroke-width="4" stroke-linecap="round"><path d="M160 22v10M160 72v10M130 52h10M180 52h10M139 31l7 7M174 66l7 7M181 31l-7 7M146 66l-7 7"/></g>
-          <circle cx="160" cy="52" r="14" fill="#ffd45c"/>
-          <path d="M70 70V30" stroke="#cfc6b6" stroke-width="3"/><rect x="70" y="30" width="30" height="20" fill="#c1272d"/><path d="M85 34l2.4 7.2h-6.2l5-4.4h-6.2z" fill="none" stroke="#006233" stroke-width="1.4"/>
-          <path d="M18 112L100 70l82 42z" fill="#23308a"/>
-          <rect x="26" y="112" width="148" height="148" fill="#f6b93b"/>
-          <circle cx="100" cy="96" r="10" fill="#fff7ec"/><path d="M100 90v6l4 3" stroke="#23308a" stroke-width="2" fill="none"/>
-          <g fill="#fff7ec"><rect x="40" y="128" width="28" height="26" rx="3"/><rect x="86" y="128" width="28" height="26" rx="3"/><rect x="132" y="128" width="28" height="26" rx="3"/><rect x="40" y="168" width="28" height="26" rx="3"/><rect x="132" y="168" width="28" height="26" rx="3"/></g>
-          <g fill="#23308a" opacity=".85"><rect x="44" y="132" width="20" height="18" rx="2"/><rect x="90" y="132" width="20" height="18" rx="2"/><rect x="136" y="132" width="20" height="18" rx="2"/><rect x="44" y="172" width="20" height="18" rx="2"/><rect x="136" y="172" width="20" height="18" rx="2"/></g>
-          <rect x="82" y="196" width="36" height="64" rx="4" fill="#23308a"/><rect x="72" y="174" width="56" height="14" rx="3" fill="#f08a1c"/>
-        </svg></div>
-        <div class="plaque"><b>École Chems</b><span>Crèche au bac · 3 langues</span></div>
-      </div>
-
-    </div>
-    <div class="fleches">
-      <button id="gauche" aria-label="Bâtiment précédent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 6l-6 6 6 6"/></svg></button>
-      <button id="droite" aria-label="Bâtiment suivant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M9 6l6 6-6 6"/></svg></button>
-    </div>
+  <div class="roulette" id="roulette">
+    <div class="plateau" id="plateau"><div class="moyeu"></div></div>
+    <div class="pions" id="pions"></div>
+    <i class="bille" id="bille"></i>
   </div>
+  <button class="lancer" id="lancer" type="button">🎰 Tourner la roue</button>
+  <div class="resultat" id="resultat" aria-live="polite"></div>
 </section>
 
 <footer class="bio" style="min-height:0;padding-top:30px">
@@ -181,28 +111,111 @@
   };
   document.getElementById("vers-quartier").addEventListener("click", e => { e.preventDefault(); glisser(document.getElementById("quartier")); });
 
-  // Les bâtiments sortent du sol quand la rue arrive à l'écran
-  const rue = document.getElementById("rue");
-  const obs = new IntersectionObserver(es => es.forEach(x => { if (x.isIntersecting) { rue.classList.add("levee"); obs.disconnect(); } }), { threshold: .25 });
-  obs.observe(rue);
+  // La roulette : les bâtiments sont posés comme des pions sur une roue de casino
+  const COMMERCES = [
+    { nom: "Baggli", type: "Glacier · Casablanca", facade: "img/facade-baggli.webp", apercu: "img/baggli.webp", lien: "https://sinoxchikhaoui-arch.github.io/baggli-glacier/" },
+    { nom: "Chickpeas", type: "Resto libanais · Bouskoura", facade: "img/facade-chickpeas.webp", apercu: "img/chickpeas.webp", lien: "https://sinoxchikhaoui-arch.github.io/chickpeas/" },
+    { nom: "École Chems", type: "Crèche au bac · Casablanca", facade: "img/facade-chems.webp", apercu: "img/ecole-chems.webp", lien: "https://sinoxchikhaoui-arch.github.io/ecole-chems/" },
+  ];
+  // Au moins 6 cases sur la roue : on répète les commerces s'il y en a peu
+  const N = COMMERCES.length >= 6 ? COMMERCES.length : COMMERCES.length * Math.ceil(6 / COMMERCES.length);
+  const cases = Array.from({ length: N }, (_, i) => COMMERCES[i % COMMERCES.length]);
+  const PAS = 360 / N, PENTE = .46;
+  const roue = document.getElementById("roulette"), plateau = document.getElementById("plateau");
+  const pionsBox = document.getElementById("pions"), bille = document.getElementById("bille"), resultat = document.getElementById("resultat");
+  plateau.style.background = `radial-gradient(circle,#0f5a3a 0 30%,transparent 30.5%),conic-gradient(from ${-PAS / 2}deg,${cases.map((_, i) => `${i % 2 ? "#151515" : "#b3242b"} ${i * PAS}deg ${(i + 1) * PAS}deg`).join(",")})`;
+  pionsBox.innerHTML = cases.map((c, i) => `<button class="pion" type="button" data-i="${i}" aria-label="${c.nom} : voir l'aperçu du site">
+    <span class="socle"></span><img src="${c.facade}" alt="" width="600" height="803" draggable="false"></button>`).join("");
+  const pions = [...pionsBox.children];
 
-  // Toucher un bâtiment fait monter son site
-  const lots = [...document.querySelectorAll(".lot")];
-  const ouvrir = lot => lots.forEach(l => {
-    const o = l === lot && !l.classList.contains("ouvert");
-    l.classList.toggle("ouvert", o); l.setAttribute("aria-expanded", o);
-  });
-  lots.forEach(l => {
-    l.addEventListener("click", e => { if (!e.target.closest("a")) ouvrir(l); });
-    l.addEventListener("keydown", e => { if ((e.key === "Enter" || e.key === " ") && !e.target.closest("a")) { e.preventDefault(); ouvrir(l); } });
-  });
+  let angle = 0, vitesse = 8, mode = "ralenti", cible = 0, angleBille = 180, gagnant = -1;
+  let W = 0, R = 0, cx = 0, cy = 0, larg = 0;
+  const mesurer = () => {
+    W = roue.clientWidth; R = W * .4; larg = W * .19;
+    cx = W / 2; cy = W * .42 + R * PENTE * .2;
+    roue.style.height = `${cy + R * PENTE + W * .1}px`;
+    plateau.style.cssText += `;width:${W * .98}px;height:${W * .98}px;left:${W * .01}px;top:${cy - W * .49}px`;
+  };
+  mesurer(); addEventListener("resize", mesurer);
 
-  // Flèches et clavier pour parcourir la rue
-  const bande = document.getElementById("lots");
-  const pasLot = d => bande.scrollBy({ left: d * (lots[0].offsetWidth + 6), behavior: "smooth" });
-  document.getElementById("gauche").onclick = () => pasLot(-1);
-  document.getElementById("droite").onclick = () => pasLot(1);
-  bande.addEventListener("keydown", e => { if (e.key === "ArrowRight") pasLot(1); if (e.key === "ArrowLeft") pasLot(-1); });
+  const afficher = (i, gagne) => {
+    const c = cases[i];
+    resultat.innerHTML = `<p>${gagne ? "🎯 La roue s'arrête sur…" : "👀 Aperçu de…"} <b>${c.nom}</b> <span>${c.type}</span></p>
+      <a href="${c.lien}" target="_blank" rel="noopener"><img src="${c.apercu}" alt="Aperçu du site ${c.nom}" width="800" height="450"><span>Voir le site ↗</span></a>`;
+    resultat.classList.add("visible");
+  };
+  const caseDevant = () => ((Math.round((180 - angle) / PAS) % N) + N) % N;
+
+  const dessiner = () => {
+    plateau.style.transform = `scaleY(${PENTE}) rotate(${angle}deg)`;
+    pions.forEach((p, i) => {
+      const t = (i * PAS + angle) * Math.PI / 180, prof = -Math.cos(t);       // prof = 1 devant, -1 au fond
+      const x = cx + R * Math.sin(t), y = cy - R * Math.cos(t) * PENTE, e = .72 + .28 * (prof + 1) / 2;
+      p.style.width = `${larg}px`;
+      p.style.transform = `translate(${x - larg / 2}px,${y - larg * 1.34}px) scale(${e})`;
+      p.style.zIndex = Math.round(100 + prof * 50);
+      p.style.filter = `brightness(${.55 + .45 * (prof + 1) / 2})`;
+      p.classList.toggle("gagne", i === gagnant);
+    });
+    const tb = angleBille * Math.PI / 180;
+    bille.style.transform = `translate(${cx + R * 1.12 * Math.sin(tb) - 6}px,${cy - R * 1.12 * Math.cos(tb) * PENTE - 6}px)`;
+    bille.style.zIndex = Math.round(100 - Math.cos(tb) * 50) + 1;
+  };
+
+  // Boucle : roue au ralenti, lancée, freinage puis arrêt pile sur une case
+  let t0 = performance.now(), depart = 0, arrivee = 0, tDebut = 0, billeDepart = 0, billeArrivee = 180;
+  const arreter = () => {
+    const i = caseDevant(); depart = angle; arrivee = 180 - i * PAS; while (arrivee - depart > 180) arrivee -= 360; while (depart - arrivee > 180) arrivee += 360;
+    billeDepart = angleBille; billeArrivee = 180 + 360 * Math.round((angleBille - 180) / 360);
+    cible = i; tDebut = performance.now(); mode = "arret";
+  };
+  (function boucle(t) {
+    const dt = Math.min(.05, (t - t0) / 1000); t0 = t;
+    if (mode === "ralenti") angle += vitesse * dt;
+    else if (mode === "lance") {
+      angle += vitesse * dt; angleBille -= vitesse * 1.25 * dt;
+      vitesse *= Math.exp(-.85 * dt);
+      if (Math.abs(vitesse) < 40) arreter();
+    } else if (mode === "arret") {
+      const p = Math.min(1, (t - tDebut) / 900), e = 1 - Math.pow(1 - p, 3);
+      angle = depart + (arrivee - depart) * e; angleBille = billeDepart + (billeArrivee - billeDepart) * e;
+      if (p === 1) { mode = "fini"; gagnant = cible; afficher(cible, true); }
+    }
+    dessiner(); requestAnimationFrame(boucle);
+  })(t0);
+
+  const lancer = (force = 1) => {
+    gagnant = -1; resultat.classList.remove("visible");
+    vitesse = (520 + Math.random() * 380) * force; mode = "lance";
+  };
+  document.getElementById("lancer").addEventListener("click", () => lancer());
+
+  // Glisser la roue avec la souris ou le doigt
+  let tire = null;
+  roue.addEventListener("pointerdown", e => { tire = { x: e.clientX, t: performance.now(), v: 0, bouge: 0 }; roue.setPointerCapture(e.pointerId); });
+  roue.addEventListener("pointermove", e => {
+    if (!tire) return;
+    const dx = e.clientX - tire.x, now = performance.now();
+    if (Math.abs(dx) + tire.bouge < 4) return;
+    tire.bouge += Math.abs(dx); mode = "main"; gagnant = -1;
+    const d = -dx * 180 / (Math.PI * R); angle += d; angleBille += d;
+    tire.v = d / Math.max(.008, (now - tire.t) / 1000); tire.x = e.clientX; tire.t = now;
+  });
+  const lacher = e => {
+    if (!tire) return;
+    const fort = tire.bouge > 4; const v = tire.v; tire = null;
+    if (!fort) { const p = document.elementFromPoint(e.clientX, e.clientY)?.closest(".pion"); if (p) amener(+p.dataset.i); return; }
+    if (Math.abs(v) > 120) { resultat.classList.remove("visible"); vitesse = Math.max(-1400, Math.min(1400, v)); mode = "lance"; } else arreter();
+  };
+  roue.addEventListener("pointerup", lacher); roue.addEventListener("pointercancel", () => { tire = null; arreter(); });
+
+  // Toucher un bâtiment le ramène devant ; le survoler montre son aperçu
+  const amener = i => { gagnant = -1; depart = angle; arrivee = 180 - i * PAS; while (arrivee - depart > 180) arrivee -= 360; while (depart - arrivee > 180) arrivee += 360;
+    billeDepart = angleBille; billeArrivee = angleBille; cible = i; tDebut = performance.now(); mode = "arret"; };
+  pions.forEach(p => {
+    p.addEventListener("mouseenter", () => { if (mode === "ralenti" || mode === "fini") afficher(+p.dataset.i, false); });
+    p.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); amener(+p.dataset.i); } });
+  });
 }
 </script>
 </body>
