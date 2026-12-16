@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yassine Studio · Sites web et pubs pour les commerces au Maroc</title>
+<meta name="claude:search" content="Page lien en bio d'un studio qui crée des sites web et des pubs pour les commerces marocains. On touche des boutons pour demander un site ou une pub, puis on visite un petit quartier dessiné où les bâtiments sortent du sol et font monter un écran avec le site de chaque commerce. Ciel de nuit vivant, étoile de zellige et logo dont le point orange suit le doigt, façon Linktree illustré.">
+<meta name="description" content="Sites web et visuels pub pour les restos, boutiques, écoles et pâtisseries au Maroc. Réponds à 8 questions, je t'envoie ta maquette gratuite.">
+<meta name="theme-color" content="#0b0d2a">
+<meta property="og:title" content="Yassine Studio">
+<meta property="og:description" content="Sites web et pubs pour les commerces au Maroc. Maquette gratuite.">
+<meta property="og:image" content="img/logo.png">
+<link rel="icon" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600&family=Manrope:wght@400;600;700&family=DM+Serif+Display&family=Reem+Kufi:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ciel" id="ciel" aria-hidden="true"></div>
+<div class="lune" aria-hidden="true"></div>
+<div class="zellige" aria-hidden="true"></div>
+<div class="halo" aria-hidden="true"></div>
+
+<main class="bio">
+  <div class="marque" aria-label="Logo Yassine Studio" role="img">
+    <svg class="rosace" id="rosace" aria-hidden="true"></svg>
+    <div class="disque"><span class="ys">Ys</span><span class="studio">STUDIO</span></div>
+    <i class="point" id="point"></i>
+  </div>
+  <p class="salam" lang="ar">مرحبا</p>
+  <h1>Yassine Studio</h1>
+  <p class="promesse">Je crée des sites web et des pubs pour les commerces au Maroc. Ta maquette est gratuite.</p>
+
+  <nav class="actions" aria-label="Que veux-tu faire ?">
+    <a class="bouton principal" href="demande.html">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8M12 18v3"/></svg></span>
+      <span><b>Je veux mon site</b><small>8 petites questions, 2 minutes</small></span>
+    </a>
+    <a class="bouton" href="demande.html?besoin=pub">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3"/></svg></span>
+      <span><b>Je veux une pub pour mes produits</b><small>Visuels et vidéos pour Instagram</small></span>
+    </a>
+    <a class="bouton" href="#quartier" id="vers-quartier">
+      <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 21h18M5 21V10l4-3v14M9 21V4l6 3v14M15 21v-9l4 2v7"/></svg></span>
+      <span><b>Visiter mon quartier</b><small>Les commerces pour qui j'ai imaginé un site</small></span>
+    </a>
+  </nav>
+</main>
+
+<section class="quartier" id="quartier">
+  <div class="tete">
+    <h2>La roulette de mon quartier</h2>
+    <p>Chaque bâtiment est un vrai commerce pour qui j'ai fait un site. Fais tourner la roue (ou glisse-la avec le doigt) et regarde sur quel site elle s'arrête.</p>
+  </div>
+  <div class="roulette" id="roulette">
+    <div class="plateau" id="plateau"><div class="moyeu"></div></div>
+    <div class="pions" id="pions"></div>
+    <i class="bille" id="bille"></i>
+  </div>
+  <button class="lancer" id="lancer" type="button">🎰 Tourner la roue</button>
+  <div class="resultat" id="resultat" aria-live="polite"></div>
+</section>
+
+<footer class="bio" style="min-height:0;padding-top:30px">
+  <div class="reseaux">
+    <a id="lien-whatsapp" href="#" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></svg>
+      WhatsApp
+    </a>
+    <a href="https://www.instagram.com/yassinestudio.ma/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
+      Instagram
+    </a>
+  </div>
+  <p class="pied">© 2026 Yassine Studio · Casablanca · Les sites du quartier sont des concepts</p>
+</footer>
+
+<script src="config.js"></script>
+<script src="commun.js"></script>
+<script>
+{
+  // Rosace de zellige autour du logo
+  dessinerEtoile(document.getElementById("rosace")).forEach((b, i) => {
+    b.style.fill = i % 2 ? "rgba(239,228,210,.10)" : "rgba(226,88,62,.5)";
+  });
+
+  // Le point orange du logo regarde vers le doigt / la souris
+  const point = document.getElementById("point");
+  addEventListener("pointermove", e => {
+    const r = point.parentElement.getBoundingClientRect();
+    const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2);
+    const d = Math.hypot(dx, dy) || 1, m = Math.min(5, d / 40);
+    point.style.setProperty("--ox", `${dx / d * m}px`);
+    point.style.setProperty("--oy", `${dy / d * m}px`);
+  }, { passive: true });
+
+  // Étoiles qui scintillent
+  const ciel = document.getElementById("ciel");
+  ciel.innerHTML = Array.from({ length: 60 }, () =>
+    `<i style="left:${Math.random() * 100}%;top:${Math.random() * 70}%;--d:${3 + Math.random() * 4}s;--l:${-Math.random() * 6}s;transform:scale(${.6 + Math.random() * 1.1})"></i>`).join("");
+
+  document.getElementById("lien-whatsapp").href =
+    `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Salam Yassine 👋 Je viens de ton Instagram.")}`;
+
+  // Glissement doux vers le quartier
+  const glisser = cible => {
+    const fin = cible.getBoundingClientRect().top + scrollY - 20, debut = scrollY, t0 = performance.now(), duree = 1300;
+    const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    (function pas(t) { const p = Math.min(1, (t - t0) / duree); scrollTo(0, debut + (fin - debut) * ease(p)); if (p < 1) requestAnimationFrame(pas); })(t0);
+  };
+  document.getElementById("vers-quartier").addEventListener("click", e => { e.preventDefault(); glisser(document.getElementById("quartier")); });
+
+  // La roulette : les bâtiments sont posés comme des pions sur une roue de casino
+  const COMMERCES = [
+    { nom: "Baggli", type: "Glacier · Casablanca", facade: "img/facade-baggli.webp", apercu: "img/baggli.webp", lien: "https://sinoxchikhaoui-arch.github.io/baggli-glacier/" },
+    { nom: "Chickpeas", type: "Resto libanais · Bouskoura", facade: "img/facade-chickpeas.webp", apercu: "img/chickpeas.webp", lien: "https://sinoxchikhaoui-arch.github.io/chickpeas/" },
+    { nom: "École Chems", type: "Crèche au bac · Casablanca", facade: "img/facade-chems.webp", apercu: "img/ecole-chems.webp", lien: "https://sinoxchikhaoui-arch.github.io/ecole-chems/" },
+  ];
+  // Au moins 6 cases sur la roue : on répète les commerces s'il y en a peu
+  const N = COMMERCES.length >= 6 ? COMMERCES.length : COMMERCES.length * Math.ceil(6 / COMMERCES.length);
+  const cases = Array.from({ length: N }, (_, i) => COMMERCES[i % COMMERCES.length]);
+  const PAS = 360 / N, PENTE = .46;
+  const roue = document.getElementById("roulette"), plateau = document.getElementById("plateau");
+  const pionsBox = document.getElementById("pions"), bille = document.getElementById("bille"), resultat = document.getElementById("resultat");
+  plateau.style.background = `radial-gradient(circle,#0f5a3a 0 30%,transparent 30.5%),conic-gradient(from ${-PAS / 2}deg,${cases.map((_, i) => `${i % 2 ? "#151515" : "#b3242b"} ${i * PAS}deg ${(i + 1) * PAS}deg`).join(",")})`;
+  pionsBox.innerHTML = cases.map((c, i) => `<button class="pion" type="button" data-i="${i}" aria-label="${c.nom} : voir l'aperçu du site">
+    <span class="socle"></span><img src="${c.facade}" alt="" width="600" height="803" draggable="false"></button>`).join("");
+  const pions = [...pionsBox.children];
+
+  let angle = 0, vitesse = 8, mode = "ralenti", cible = 0, angleBille = 180, gagnant = -1;
+  let W = 0, R = 0, cx = 0, cy = 0, larg = 0;
+  const mesurer = () => {
+    W = roue.clientWidth; R = W * .4; larg = W * .19;
+    cx = W / 2; cy = W * .42 + R * PENTE * .2;
+    roue.style.height = `${cy + R * PENTE + W * .1}px`;
+    plateau.style.cssText += `;width:${W * .98}px;height:${W * .98}px;left:${W * .01}px;top:${cy - W * .49}px`;
+  };
+  mesurer(); addEventListener("resize", mesurer);
+
+  const afficher = (i, gagne) => {
+    const c = cases[i];
+    resultat.innerHTML = `<p>${gagne ? "🎯 La roue s'arrête sur…" : "👀 Aperçu de…"} <b>${c.nom}</b> <span>${c.type}</span></p>
+      <a href="${c.lien}" target="_blank" rel="noopener"><img src="${c.apercu}" alt="Aperçu du site ${c.nom}" width="800" height="450"><span>Voir le site ↗</span></a>`;
+    resultat.classList.add("visible");
+  };
+  const caseDevant = () => ((Math.round((180 - angle) / PAS) % N) + N) % N;
+
+  const dessiner = () => {
+    plateau.style.transform = `scaleY(${PENTE}) rotate(${angle}deg)`;
+    pions.forEach((p, i) => {
+      const t = (i * PAS + angle) * Math.PI / 180, prof = -Math.cos(t);       // prof = 1 devant, -1 au fond
+      const x = cx + R * Math.sin(t), y = cy - R * Math.cos(t) * PENTE, e = .72 + .28 * (prof + 1) / 2;
+      p.style.width = `${larg}px`;
+      p.style.transform = `translate(${x - larg / 2}px,${y - larg * 1.34}px) scale(${e})`;
+      p.style.zIndex = Math.round(100 + prof * 50);
+      p.style.filter = `brightness(${.55 + .45 * (prof + 1) / 2})`;
+      p.classList.toggle("gagne", i === gagnant);
+    });
+    const tb = angleBille * Math.PI / 180;
+    bille.style.transform = `translate(${cx + R * 1.12 * Math.sin(tb) - 6}px,${cy - R * 1.12 * Math.cos(tb) * PENTE - 6}px)`;
+    bille.style.zIndex = Math.round(100 - Math.cos(tb) * 50) + 1;
+  };
+
+  // Boucle : roue au ralenti, lancée, freinage puis arrêt pile sur une case
+  let t0 = performance.now(), depart = 0, arrivee = 0, tDebut = 0, billeDepart = 0, billeArrivee = 180;
+  const arreter = () => {
+    const i = caseDevant(); depart = angle; arrivee = 180 - i * PAS; while (arrivee - depart > 180) arrivee -= 360; while (depart - arrivee > 180) arrivee += 360;
+    billeDepart = angleBille; billeArrivee = 180 + 360 * Math.round((angleBille - 180) / 360);
+    cible = i; tDebut = performance.now(); mode = "arret";
+  };
+  (function boucle(t) {
+    const dt = Math.min(.05, (t - t0) / 1000); t0 = t;
+    if (mode === "ralenti") angle += vitesse * dt;
+    else if (mode === "lance") {
+      angle += vitesse * dt; angleBille -= vitesse * 1.25 * dt;
+      vitesse *= Math.exp(-.85 * dt);
+      if (Math.abs(vitesse) < 40) arreter();
+    } else if (mode === "arret") {
+      const p = Math.min(1, (t - tDebut) / 900), e = 1 - Math.pow(1 - p, 3);
+      angle = depart + (arrivee - depart) * e; angleBille = billeDepart + (billeArrivee - billeDepart) * e;
+      if (p === 1) { mode = "fini"; gagnant = cible; afficher(cible, true); }
+    }
+    dessiner(); requestAnimationFrame(boucle);
+  })(t0);
+
+  const lancer = (force = 1) => {
+    gagnant = -1; resultat.classList.remove("visible");
+    vitesse = (520 + Math.random() * 380) * force; mode = "lance";
+  };
+  document.getElementById("lancer").addEventListener("click", () => lancer());
+
+  // Glisser la roue avec la souris ou le doigt
+  let tire = null;
+  roue.addEventListener("pointerdown", e => { tire = { x: e.clientX, t: performance.now(), v: 0, bouge: 0 }; roue.setPointerCapture(e.pointerId); });
+  roue.addEventListener("pointermove", e => {
+    if (!tire) return;
+    const dx = e.clientX - tire.x, now = performance.now();
+    if (Math.abs(dx) + tire.bouge < 4) return;
+    tire.bouge += Math.abs(dx); mode = "main"; gagnant = -1;
+    const d = -dx * 180 / (Math.PI * R); angle += d; angleBille += d;
+    tire.v = d / Math.max(.008, (now - tire.t) / 1000); tire.x = e.clientX; tire.t = now;
+  });
+  const lacher = e => {
+    if (!tire) return;
+    const fort = tire.bouge > 4; const v = tire.v; tire = null;
+    if (!fort) { const p = document.elementFromPoint(e.clientX, e.clientY)?.closest(".pion"); if (p) amener(+p.dataset.i); return; }
+    if (Math.abs(v) > 120) { resultat.classList.remove("visible"); vitesse = Math.max(-1400, Math.min(1400, v)); mode = "lance"; } else arreter();
+  };
+  roue.addEventListener("pointerup", lacher); roue.addEventListener("pointercancel", () => { tire = null; arreter(); });
+
+  // Toucher un bâtiment le ramène devant ; le survoler montre son aperçu
+  const amener = i => { gagnant = -1; depart = angle; arrivee = 180 - i * PAS; while (arrivee - depart > 180) arrivee -= 360; while (depart - arrivee > 180) arrivee += 360;
+    billeDepart = angleBille; billeArrivee = angleBille; cible = i; tDebut = performance.now(); mode = "arret"; };
+  pions.forEach(p => {
+    p.addEventListener("mouseenter", () => { if (mode === "ralenti" || mode === "fini") afficher(+p.dataset.i, false); });
+    p.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); amener(+p.dataset.i); } });
+  });
+}
+</script>
+</body>
+</html>
