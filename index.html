@@ -3,250 +3,304 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yassine Studio · Sites web et pubs pour les commerces au Maroc</title>
-<meta name="claude:search" content="Page lien en bio d'un studio qui crée des sites web et des pubs pour les commerces marocains. Grand nom qui s'étire vers le doigt, gros boutons à ombre dure, et des façades de commerces qu'on swipe à droite ou à gauche comme sur une appli de rencontre, avec un écran « C'est un match ! ». Fond bleu Majorelle, jaune citron et blanc chaux, façon affiche de rue colorée.">
-<meta name="description" content="Sites web et visuels pub pour les restos, boutiques, écoles et pâtisseries au Maroc. Réponds à 8 questions, je t'envoie ta maquette gratuite.">
-<meta name="theme-color" content="#1f3fd6">
+<title>Yassine Studio, sites web pour les commerces au Maroc</title>
+<meta name="description" content="Donne le nom de ton commerce, je m'occupe du reste. Ta maquette de site est gratuite.">
+<meta name="theme-color" content="#0f3532">
 <meta property="og:title" content="Yassine Studio">
-<meta property="og:description" content="Sites web et pubs pour les commerces au Maroc. Maquette gratuite.">
-<meta property="og:image" content="img/logo.png">
+<meta property="og:description" content="Donne le nom de ton commerce, je m'occupe du reste. Maquette gratuite.">
+<meta property="og:image" content="https://sinoxchikhaoui-arch.github.io/yassine-studio/img/logo.png">
 <link rel="icon" href="img/logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Lalezar&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..700&family=Source+Serif+4:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
-<div class="zellige" aria-hidden="true"></div>
-<div class="halo" aria-hidden="true"></div>
-
-<div class="ruban" aria-hidden="true"><div id="ruban"></div></div>
-
-<main class="affiche">
-  <div class="entete">
-    <div class="mini-logo">Ys<i></i></div>
-    <div class="dispo"><i></i>Dispo cette semaine</div>
+<div class="accueil">
+  <div class="cadre">
+    <header class="haut">
+      <a class="logo" href="index.html" aria-label="Yassine Studio">Ys<i></i><span>Yassine Studio</span></a>
+      <nav><a href="#exemples" id="vers-exemples">Exemples</a></nav>
+    </header>
+    <main class="heros">
+      <div>
+        <h1>Donne le nom de ton commerce, je fais ton site</h1>
+        <p class="intro">Textes, photos, mise en ligne : je m'occupe de tout. Ta maquette est gratuite.</p>
+        <form class="formulaire" id="formulaire" novalidate>
+          <label for="nom">Comment s'appelle ton commerce ?</label>
+          <input class="champ" id="nom" name="nom" maxlength="40" autocomplete="organization" enterkeyhint="send" dir="auto" placeholder="Exemple : Café Atlas" aria-describedby="erreur">
+          <p class="erreur" id="erreur" role="alert" hidden>Écris le nom de ton commerce pour continuer.</p>
+          <fieldset>
+            <legend>Ton métier</legend>
+            <div class="metiers" id="metiers"></div>
+          </fieldset>
+          <button class="principal" type="submit">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></svg>
+            Recevoir ma maquette gratuite
+          </button>
+          <p class="note">WhatsApp s'ouvre avec ton message déjà écrit. Tu appuies sur envoyer, c'est tout.</p>
+        </form>
+      </div>
+      <div class="apercu" id="apercu">
+        <div class="fenetre" id="fenetre" aria-hidden="true">
+          <div class="barre"><i></i><div class="adresse" id="a-adresse"></div></div>
+          <div class="mini">
+            <div class="mini-nav"><b id="a-marque" dir="auto"></b><span id="a-menu"></span></div>
+            <div class="mini-texte"><div class="mini-nom" id="a-nom" dir="auto"></div><p class="mini-phrase" id="a-phrase"></p><span class="mini-bouton" id="a-bouton"></span></div>
+            <div class="mini-dessin" id="a-dessin"></div>
+          </div>
+        </div>
+        <p class="legende">Un simple aperçu. Ta vraie maquette sera faite sur mesure, avec tes photos.</p>
+      </div>
+    </main>
   </div>
+</div>
 
-  <h1 class="nom" id="nom" aria-label="Yassine Studio"><span aria-hidden="true">Yassine</span><span aria-hidden="true">Studio</span></h1>
-  <p class="salut" lang="ar">أهلا بيك</p>
-  <p class="promesse">Je crée des sites web et des pubs pour les commerces au Maroc. Ta maquette est gratuite.</p>
-
-  <nav class="actions" aria-label="Que veux-tu faire ?">
-    <a class="bloc jaune" href="demande.html">
-      <span><b>Je veux mon site</b><small>8 petites questions, 2 minutes</small></span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
-    <a class="bloc" href="demande.html?besoin=pub">
-      <span><b>Je veux une pub</b><small>Visuels et vidéos pour Instagram</small></span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-    </a>
-    <a class="bloc" href="#exemples" id="vers-exemples">
-      <span><b>Voir des exemples</b><small>Swipe-les à droite ou à gauche</small></span>
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
-    </a>
-  </nav>
-</main>
-
-<section class="paquet-zone" id="exemples">
-  <h2>Swipe mes sites</h2>
-  <p>À droite si tu aimes ❤️, à gauche si c'est bof. Touche une façade pour voir son profil et entrer dans le site.</p>
-  <div class="paquet" id="paquet" tabindex="0" aria-label="Façades des sites. Flèche droite : j'aime, flèche gauche : bof, Entrée : voir le profil."></div>
-  <div class="swipe-btns">
-    <button class="b-non" id="b-non" aria-label="Bof, site suivant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    <button class="b-voir" id="b-voir" aria-label="Voir le profil du site"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></button>
-    <button class="b-oui" id="b-oui" aria-label="J'aime ce site"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21Z"/></svg></button>
+<section class="etapes">
+  <div class="cadre">
+    <h2>Tu n'as presque rien à faire</h2>
+    <ol>
+      <li><b>1. Tu donnes le nom</b><p>Un nom, un métier, et ton message part sur WhatsApp.</p></li>
+      <li><b>2. Je prépare tout</b><p>Je fais la maquette, les textes et les images de ton site.</p></li>
+      <li><b>3. Tu dis oui</b><p>Si elle te plaît, je mets ton site en ligne. Sinon, tu ne dois rien.</p></li>
+    </ol>
   </div>
-  <p class="compteur" id="compteur">1 / 3</p>
 </section>
 
-<div class="voile" id="voile"></div>
-<div class="profil" id="profil" role="dialog" aria-modal="true" aria-labelledby="p-nom" aria-hidden="true">
-  <div class="haut"><img id="p-facade" alt=""><button class="fermer" id="p-fermer" aria-label="Fermer">×</button></div>
-  <div class="corps">
-    <h3 id="p-nom"></h3>
-    <p class="lieu" id="p-lieu"></p>
-    <p class="bio" id="p-bio"></p>
-    <div class="gouts" id="p-gouts"></div>
-    <div class="ecran"><img id="p-ecran" alt=""></div>
-    <a class="entrer" id="p-entrer" href="#" target="_blank" rel="noopener">Entrer dans le site
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <div class="duo"><button id="p-bof">✗ Bof</button><button class="j-aime" id="p-aime">❤️ J'aime</button></div>
-    <small>Site concept créé par Yassine Studio.</small>
+<section class="exemples" id="exemples">
+  <div class="cadre">
+    <div class="exemples-texte">
+      <h2>Trouve le style qui te plaît</h2>
+      <p>Glisse à droite si tu aimes, à gauche sinon. Touche une façade pour voir son site.</p>
+      <a class="grand-ecran" id="grand-ecran" target="_blank" rel="noopener"><img id="ge-img" width="800" height="450" alt=""></a>
+    </div>
+    <div class="jeu">
+      <div class="paquet" id="paquet" tabindex="0" role="group" aria-label="Façades des sites. Flèche droite : j'aime. Flèche gauche : suivant. Entrée : voir le site."></div>
+      <div class="swipe-btns">
+        <button class="b-non" id="b-non" aria-label="Je n'aime pas, site suivant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        <button class="b-voir" id="b-voir">Voir le site</button>
+        <button class="b-oui" id="b-oui" aria-label="J'aime ce site"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.3 3 4.5 6.8 4.5c2.1 0 3.6 1.2 5.2 3 1.6-1.8 3.1-3 5.2-3 3.8 0 5.9 3.8 4.4 7.2C19.5 16.4 12 21 12 21Z"/></svg></button>
+      </div>
+      <p class="compteur" id="compteur" aria-live="polite"></p>
+    </div>
   </div>
-</div>
-
-<div class="match" id="match" role="dialog" aria-modal="true" aria-labelledby="m-titre" aria-hidden="true">
-  <h3 id="m-titre">C'est un match !</h3>
-  <p id="m-texte"></p>
-  <div class="ronds"><div class="r-site"><img id="m-img" alt=""></div><div class="moi">Ys</div></div>
-  <div class="boutons">
-    <a class="b1" href="demande.html">Je veux le même pour mon commerce</a>
-    <a class="b2" id="m-visiter" href="#" target="_blank" rel="noopener">Entrer dans le site</a>
-    <button class="b3" id="m-continuer">Continuer à swiper</button>
-  </div>
-</div>
+</section>
 
 <footer class="pied">
-  <a id="lien-whatsapp" href="#" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.6.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.4.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.2-1.2-.2-.2-.4-.3Z"/></svg>
-    WhatsApp
-  </a>
-  <a href="https://www.instagram.com/yassinestudio.ma/" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>
-    Instagram
-  </a>
-  <p>© 2026 Yassine Studio · Casablanca. Les exemples sont des concepts.</p>
+  <div class="cadre">
+    <div><a id="lien-pub" target="_blank" rel="noopener">Je veux une pub</a><a id="lien-whatsapp" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.instagram.com/yassinestudio.ma/" target="_blank" rel="noopener">Instagram</a></div>
+    <p>© 2026 Yassine Studio, Casablanca. Les exemples sont des concepts.</p>
+  </div>
 </footer>
+
+<div class="voile" id="voile"></div>
+<div class="fiche" id="profil" role="dialog" aria-modal="true" aria-labelledby="p-nom" inert>
+  <button class="fermer" id="p-fermer" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <img class="ecran" id="p-ecran" alt="">
+  <div class="corps">
+    <h3 id="p-nom"></h3><p class="lieu" id="p-lieu"></p><p class="bio" id="p-bio"></p>
+    <a class="principal" id="p-entrer" target="_blank" rel="noopener">Entrer dans le site</a>
+    <button class="secondaire" id="p-aime">J'aime ce style</button>
+  </div>
+</div>
+<div class="fiche fiche-match" id="match" role="dialog" aria-modal="true" aria-labelledby="m-titre" inert>
+  <div class="corps">
+    <div class="ronds"><div class="r-site"><img id="m-img" alt=""></div><div class="moi">Ys</div></div>
+    <h3 id="m-titre">C'est un match !</h3>
+    <p class="bio" id="m-texte"></p>
+    <button class="principal" id="m-meme">Je veux ce style</button>
+    <a class="secondaire" id="m-visiter" target="_blank" rel="noopener">Entrer dans le site</a>
+    <button class="lien" id="m-continuer">Continuer</button>
+  </div>
+</div>
 
 <script src="config.js"></script>
 <script src="commun.js"></script>
 <script>
 {
-  // Ruban qui défile (le texte est doublé pour une boucle sans saut)
-  const mots = ["Sites web", "سلام", "Pubs Instagram", "Casablanca", "مرحبا", "Bouskoura", "Maquette gratuite", "Restos · boutiques · écoles"];
-  const ligne = mots.map(m => /[؀-ۿ]/.test(m) ? `<span lang="ar">${m}</span>` : `<span>${m}</span>`).join("✦");
-  document.getElementById("ruban").innerHTML = ligne + "✦" + ligne + "✦";
+  const $ = id => document.getElementById(id);
+  const wa = t => `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;
+  const doux = !matchMedia("(prefers-reduced-motion:reduce)").matches;
 
-  // Le nom s'étire vers le doigt / la souris
-  const lignes = [...document.querySelectorAll("#nom span")];
-  const etirer = x => {
-    lignes[0].style.setProperty("--w", (62 + 63 * x).toFixed(0));
-    lignes[1].style.setProperty("--w", (62 + 63 * (1 - x)).toFixed(0));
-  };
-  addEventListener("pointermove", e => etirer(e.clientX / innerWidth), { passive: true });
-  // Petit étirement au chargement pour montrer que c'est vivant
-  setTimeout(() => etirer(1), 300); setTimeout(() => etirer(0), 1000); setTimeout(() => etirer(.6), 1700);
-
-  document.getElementById("lien-whatsapp").href =
-    `https://wa.me/${WHATSAPP}?text=${encodeURIComponent("Salam Yassine 👋 Je viens de ton Instagram.")}`;
-
-  // Glissement doux vers les exemples
-  document.getElementById("vers-exemples").addEventListener("click", e => {
-    e.preventDefault();
-    const fin = document.getElementById("exemples").getBoundingClientRect().top + scrollY - 20, debut = scrollY, t0 = performance.now();
-    const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
-    (function pas(t) { const p = Math.min(1, (t - t0) / 1200); scrollTo(0, debut + (fin - debut) * ease(p)); if (p < 1) requestAnimationFrame(pas); })(t0);
-  });
-
-  // ---------- « Tinder des sites » ----------
-  const SITES = [
-    { nom: "Baggli", lieu: "📍 Glacier · Casablanca", facade: "facade-baggli", ecran: "baggli", url: "https://sinoxchikhaoui-arch.github.io/baggli-glacier/",
-      bio: "Glacier artisanal qui cherche des clients gourmands. Son site en 3D donne envie de passer commander.", gouts: ["🍦 Glaces maison", "✨ Effets 3D", "📱 Parfait sur téléphone"] },
-    { nom: "Chickpeas", lieu: "📍 Resto libanais · Bouskoura", facade: "facade-chickpeas", ecran: "chickpeas", url: "https://sinoxchikhaoui-arch.github.io/chickpeas/",
-      bio: "Resto libanais qui aime le houmous et les commandes faciles. Menu en photos, réservation facile.", gouts: ["🧆 Menu en photos", "🛵 Commande WhatsApp", "🕒 Horaires clairs"] },
-    { nom: "École Chems", lieu: "📍 De la crèche au bac · Casablanca", facade: "facade-chems", ecran: "ecole-chems", url: "https://sinoxchikhaoui-arch.github.io/ecole-chems/",
-      bio: "École qui parle 3 langues et rassure les parents dès la première visite.", gouts: ["🇫🇷 🇲🇦 🇬🇧 3 langues", "🎓 Inscriptions en ligne", "📸 Vie de l'école"] },
+  // ---------- Métiers : couleurs, textes et dessin de l'aperçu ----------
+  // "mots" sert à deviner le métier tout seul à partir du nom
+  const METIERS = [
+    { nom: "Restaurant ou café", mots: /resto|restau|caf[eé]|snack|grill|pizz|burger|tacos|food|kitchen|cuisine|table|مطعم|مقهى/i,
+      c: ["#fff3e2", "#3a1a0c", "#b63d1c"], menu: "Carte   Réserver", phrase: "Une bonne table, à deux pas de chez toi.", bouton: "Réserver une table",
+      d: `<circle cx="100" cy="104" r="84" fill="A"/><circle cx="100" cy="104" r="62" fill="F"/><path d="M58 112a42 42 0 0 1 84 0Z" fill="E"/><circle cx="100" cy="66" r="7" fill="E"/><path d="M48 118h104" stroke="E" stroke-width="7" stroke-linecap="round"/>` },
+    { nom: "Pâtisserie ou glacier", mots: /p[aâ]tis|boulang|glac|gelat|cake|sweet|sucr|g[aâ]teau|biscuit|donut|cookie|حلوي|مخبزة/i,
+      c: ["#ffeef0", "#4a1526", "#b52c55"], menu: "Gâteaux   Commander", phrase: "Fait maison, chaque matin.", bouton: "Commander un gâteau",
+      d: `<path d="M34 178h132" stroke="E" stroke-width="7" stroke-linecap="round"/><path d="M44 112h112v60H44Z" fill="A"/><path d="M44 112c0-22 112-22 112 0v14c-10 14-18 14-28 0-10 14-18 14-28 0-10 14-18 14-28 0-10 14-18 14-28 0Z" fill="E"/><path d="M100 94V62" stroke="A" stroke-width="9" stroke-linecap="round"/><path d="M100 50c-9-11 0-20 0-28 9 9 11 18 0 28Z" fill="E"/>` },
+    { nom: "Boutique", mots: /boutique|shop|store|mode|fashion|v[eê]tement|d[eé]co|bijou|caftan|wear|متجر/i,
+      c: ["#eceaf8", "#221c46", "#5a45c0"], menu: "Nouveautés   Panier", phrase: "La nouvelle collection est arrivée.", bouton: "Voir la collection",
+      d: `<path d="M44 72h112l12 108H32Z" fill="A"/><path d="M72 92V58a28 28 0 0 1 56 0v34" fill="none" stroke="E" stroke-width="8" stroke-linecap="round"/><path d="M70 136h60" stroke="F" stroke-width="7" stroke-linecap="round"/>` },
+    { nom: "Beauté ou coiffure", mots: /beaut|coiff|barber|spa|salon|hair|nail|ongle|hammam|esth[eé]t|صالون/i,
+      c: ["#f6e9e2", "#43241d", "#9b4a3b"], menu: "Soins   Rendez-vous", phrase: "Prends une heure rien que pour toi.", bouton: "Prendre rendez-vous",
+      d: `<ellipse cx="100" cy="82" rx="58" ry="66" fill="A"/><ellipse cx="100" cy="82" rx="43" ry="51" fill="F"/><path d="M80 62l26 40" stroke="A" stroke-width="7" stroke-linecap="round"/><path d="M100 148v34M66 184h68" stroke="E" stroke-width="9" stroke-linecap="round"/>` },
+    { nom: "École ou crèche", mots: /[eé]cole|cr[eè]che|school|groupe scolaire|acad[eé]m|institut|maternelle|garderie|مدرسة/i,
+      c: ["#e6f1fb", "#12304f", "#1c68a8"], menu: "Classes   Inscriptions", phrase: "Un endroit où ton enfant aime apprendre.", bouton: "Inscrire mon enfant",
+      d: `<path d="M100 26 184 66 100 106 16 66Z" fill="E"/><path d="M50 88v44c24 24 76 24 100 0V88l-50 24Z" fill="A"/><path d="M170 74v56" stroke="E" stroke-width="6" stroke-linecap="round"/><circle cx="170" cy="138" r="9" fill="A"/>` },
+    { nom: "Autre", mots: null,
+      c: ["#e9f3ea", "#17351f", "#2f7a46"], menu: "Services   Contact", phrase: "Le meilleur choix de ton quartier.", bouton: "Nous contacter",
+      d: `<path d="M36 90h128v90H36Z" fill="E"/><path d="M52 112h44v44H52ZM112 112h36v68h-36Z" fill="F"/><path d="M34 42h132l14 42H20Z" fill="A"/><path d="M20 84a20 16 0 0 0 40 0 20 16 0 0 0 40 0 20 16 0 0 0 40 0 20 16 0 0 0 40 0Z" fill="A"/>` },
   ];
-  const N = SITES.length, $ = id => document.getElementById(id);
-  const paquet = $("paquet");
-  const carteHTML = (s, k) => `
-    <article class="carte" data-k="${k}" style="--s:${k % 2 ? -1 : 1}" aria-label="${s.nom}">
-      <img src="img/${s.facade}.webp" alt="Façade de ${s.nom}" draggable="false" ${k ? 'loading="lazy"' : ""}>
-      <span class="etiquette">Concept</span>
-      <span class="tampon oui">J'aime</span><span class="tampon non">Bof</span>
-      <div class="degrade"><b>${s.nom}</b><span>${s.lieu.replace("📍 ", "")}</span><span class="voir">👆 Touche pour voir son profil</span></div>
-    </article>`;
-  let pos = 0, aimes = 0, occupe = false;
+  let metier = 0, choisi = false, styleAime = "";
+  $("metiers").innerHTML = METIERS.map((m, k) => `<button type="button" data-k="${k}">${m.nom}</button>`).join("");
 
-  const dessiner = () => {
-    paquet.innerHTML = SITES.map(carteHTML).join("") + `
-      <div class="fin-paquet" id="fin" hidden><b>Tu as tout vu !</b><span>Ton commerce pourrait être le prochain sur la liste.</span>
-        <a href="demande.html">Je veux mon site</a><button id="revoir">Revoir les sites</button></div>`;
-    $("revoir").onclick = () => { pos = 0; aimes = 0; dessiner(); };
-    placer();
+  const changerMetier = k => {
+    metier = k; const m = METIERS[k], [f, e, a] = m.c, st = $("fenetre").style;
+    st.setProperty("--s-fond", f); st.setProperty("--s-encre", e); st.setProperty("--s-accent", a);
+    $("a-menu").textContent = m.menu.replace(/ {3}/, "\u2003"); $("a-phrase").textContent = m.phrase; $("a-bouton").textContent = m.bouton;
+    const d = $("a-dessin");
+    d.innerHTML = `<svg viewBox="0 0 200 200">${m.d.replace(/"([FEA])"/g, (_, l) => `"${{ F: f, E: e, A: a }[l]}"`)}</svg>`;
+    d.classList.remove("neuf"); void d.offsetWidth; d.classList.add("neuf");
+    document.querySelectorAll("#metiers button").forEach((b, j) => b.setAttribute("aria-pressed", j === k));
   };
-  const cartes = () => [...paquet.querySelectorAll(".carte")];
+  // Le nom prend la plus grande taille qui tient sans couper un mot
+  const ajuster = () => {
+    const el = $("a-nom"), max = Math.max(32, Math.min(56, innerWidth * .04));
+    el.classList.remove("coupe");
+    let t = max;
+    do el.style.fontSize = `${t}px`; while ((el.scrollWidth > el.clientWidth || el.offsetHeight > t * 3.2) && (t -= 2) >= 18);
+    if (t < 18) el.classList.add("coupe");
+  };
+  addEventListener("resize", ajuster); document.fonts?.ready.then(ajuster);
+  const ecrireNom = nom => {
+    const n = nom || "Ton commerce";
+    $("a-nom").textContent = $("a-marque").textContent = n;
+    ajuster();
+    const slug = n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "");
+    $("a-adresse").textContent = `${slug || "toncommerce"}.ma`;
+  };
+  const champ = $("nom");
+  champ.addEventListener("input", () => {
+    const v = champ.value.trim(); ecrireNom(v); $("erreur").hidden = true; champ.removeAttribute("aria-invalid");
+    if (!choisi) { const k = METIERS.findIndex(m => m.mots && m.mots.test(v)); if (k >= 0 && k !== metier) changerMetier(k); }
+  });
+  $("metiers").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { choisi = true; changerMetier(+b.dataset.k); } });
+  $("formulaire").addEventListener("submit", e => {
+    e.preventDefault();
+    const v = champ.value.trim();
+    if (!v) { $("erreur").hidden = false; champ.setAttribute("aria-invalid", "true"); champ.focus(); return; }
+    const url = wa(`Salam Yassine 👋 Je veux ma maquette gratuite.\nCommerce : ${v}\nMétier : ${METIERS[metier].nom}${styleAime ? `\nStyle que j'aime : ${styleAime}` : ""}`);
+    if (!open(url, "_blank")) location.href = url;
+  });
+  changerMetier(0); ecrireNom("");
+
+  $("lien-whatsapp").href = wa("Salam Yassine 👋 Je viens de ton Instagram.");
+  $("lien-pub").href = wa("Salam Yassine 👋 Je veux une pub pour mon commerce.");
+
+  // L'aperçu s'incline vers la souris
+  addEventListener("pointermove", e => {
+    if (e.pointerType !== "mouse") return;
+    $("fenetre").style.setProperty("--ry", `${(e.clientX / innerWidth - .5) * 10}deg`);
+    $("fenetre").style.setProperty("--rx", `${(e.clientY / innerHeight - .5) * -7}deg`);
+  }, { passive: true });
+
+  // Glissement doux
+  const glisser = (y, fini) => {
+    const debut = scrollY, t0 = performance.now(), ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    (function pas(t) { const p = Math.max(0, Math.min(1, (t - t0) / 1000)); scrollTo(0, debut + (y - debut) * ease(p)); p < 1 ? requestAnimationFrame(pas) : fini?.(); })(t0);
+  };
+  $("vers-exemples").addEventListener("click", e => { e.preventDefault(); glisser($("exemples").getBoundingClientRect().top + scrollY); });
+
+  // ---------- Exemples à swiper ----------
+  const SITES = [
+    { nom: "Baggli", type: "Glacier à Casablanca", metier: 1, facade: "facade-baggli", ecran: "baggli", url: "https://sinoxchikhaoui-arch.github.io/baggli-glacier/", bio: "Un site en 3D qui donne envie de passer commander." },
+    { nom: "Chickpeas", type: "Restaurant libanais à Bouskoura", metier: 0, facade: "facade-chickpeas", ecran: "chickpeas", url: "https://sinoxchikhaoui-arch.github.io/chickpeas/", bio: "La carte, les horaires et la réservation au même endroit." },
+    { nom: "École Chems", type: "École à Casablanca", metier: 4, facade: "facade-chems", ecran: "ecole-chems", url: "https://sinoxchikhaoui-arch.github.io/ecole-chems/", bio: "Un site en trois langues, avec les inscriptions." },
+  ];
+  const N = SITES.length, paquet = $("paquet");
+  let pos = 0, occupe = false, touche = false;
+  const dessus = () => paquet.querySelector(`.carte[data-k="${pos}"]`);
   const placer = () => {
-    cartes().forEach(c => { const r = +c.dataset.k - pos; c.style.setProperty("--r", Math.max(0, Math.min(r, 3))); c.hidden = r < 0; });
+    paquet.querySelectorAll(".carte").forEach(c => { const r = c.dataset.k - pos; c.style.setProperty("--r", Math.max(0, r)); c.hidden = r < 0; });
     $("fin").hidden = pos < N;
-    $("compteur").textContent = pos < N ? `${pos + 1} / ${N}` : `${aimes} coup${aimes > 1 ? "s" : ""} de cœur sur ${N}`;
+    const s = SITES[Math.min(pos, N - 1)];
+    $("grand-ecran").href = s.url; $("ge-img").src = `img/${s.ecran}.webp`; $("ge-img").alt = `Ouvrir le site de ${s.nom}`;
+    $("compteur").textContent = pos < N ? `Site ${pos + 1} sur ${N}` : "";
     ["b-non", "b-voir", "b-oui"].forEach(id => $(id).disabled = pos >= N);
   };
-  const dessus = () => paquet.querySelector(`.carte[data-k="${pos}"]`);
-
-  // Faire partir la carte du dessus (sens : 1 = j'aime, -1 = bof)
-  const partir = sens => {
-    const c = dessus(); if (!c || occupe) return; occupe = true;
-    c.classList.remove("tient"); c.classList.add("vole");
-    c.style.setProperty("--dx", `${sens * 140}vw`); c.style.setProperty("--rot", `${sens * 35}deg`);
-    c.querySelector(sens > 0 ? ".oui" : ".non").style.setProperty("--o", 1);
-    const s = SITES[pos];
-    setTimeout(() => { pos++; if (sens > 0) aimes++; occupe = false; placer(); if (sens > 0) ouvrirMatch(s); }, 330);
+  const dessiner = () => {
+    pos = 0;
+    paquet.innerHTML = SITES.map((s, k) => `<article class="carte" data-k="${k}"><img src="img/${s.facade}.webp" alt="Façade de ${s.nom}" draggable="false">
+      <span class="tampon oui">J'aime</span><span class="tampon non">Suivant</span><div class="degrade"><b>${s.nom}</b><span>${s.type}</span></div></article>`).join("")
+      + `<div class="fin-paquet" id="fin" hidden><b>Le prochain, c'est le tien</b><button class="principal" id="fin-site">Faire mon site</button><button class="lien" id="revoir">Revoir les exemples</button></div>`;
+    $("revoir").onclick = dessiner; $("fin-site").onclick = () => versFormulaire();
+    placer();
   };
-
-  // Glisser du doigt : la carte suit, tourne, et les tampons apparaissent
+  const partir = sens => {
+    const c = dessus(); if (!c || occupe) return; occupe = touche = true;
+    const s = SITES[pos];
+    c.classList.remove("tient"); c.classList.add("vole");
+    c.style.setProperty("--dx", `${sens * 130}%`); c.style.setProperty("--rot", `${sens * 22}deg`);
+    c.querySelector(sens > 0 ? ".oui" : ".non").style.setProperty("--o", 1);
+    setTimeout(() => { pos++; occupe = false; placer(); if (sens > 0) ouvrirMatch(s); }, 330);
+  };
   let depart = null;
   paquet.addEventListener("pointerdown", e => {
-    const c = e.target.closest(".carte"); if (!c || c !== dessus() || occupe) return;
-    depart = { x: e.clientX, y: e.clientY, t: performance.now(), c };
+    const c = e.target.closest(".carte"); if (!c || c !== dessus() || occupe || e.button) return;
+    touche = true; depart = { x: e.clientX, y: e.clientY, t: performance.now(), c };
     c.setPointerCapture(e.pointerId); c.classList.add("tient");
   });
   paquet.addEventListener("pointermove", e => {
     if (!depart) return;
-    const dx = e.clientX - depart.x, dy = (e.clientY - depart.y) * .3, c = depart.c;
-    c.style.setProperty("--dx", `${dx}px`); c.style.setProperty("--dy", `${dy}px`); c.style.setProperty("--rot", `${dx / 14}deg`);
-    c.querySelector(".oui").style.setProperty("--o", Math.max(0, Math.min(1, dx / 100)));
-    c.querySelector(".non").style.setProperty("--o", Math.max(0, Math.min(1, -dx / 100)));
+    const dx = e.clientX - depart.x, c = depart.c;
+    c.style.setProperty("--dx", `${dx}px`); c.style.setProperty("--dy", `${(e.clientY - depart.y) * .25}px`); c.style.setProperty("--rot", `${dx / 18}deg`);
+    c.querySelector(".oui").style.setProperty("--o", Math.max(0, Math.min(1, dx / 90)));
+    c.querySelector(".non").style.setProperty("--o", Math.max(0, Math.min(1, -dx / 90)));
   });
   const lacher = (e, annule) => {
     if (!depart) return;
-    if (annule) e = { clientX: depart.x, clientY: depart.y + 99 };
     const { c, x, y, t } = depart; depart = null;
-    const dx = e.clientX - x, dist = Math.hypot(dx, e.clientY - y), vitesse = Math.abs(dx) / (performance.now() - t);
-    if (Math.abs(dx) > 110 || (vitesse > .6 && Math.abs(dx) > 40)) return partir(Math.sign(dx));
+    const dx = e.clientX - x, vite = Math.abs(dx) / (performance.now() - t);
+    if (!annule && (Math.abs(dx) > 100 || (vite > .6 && Math.abs(dx) > 40))) return partir(Math.sign(dx));
     c.classList.remove("tient");
     ["--dx", "--dy", "--rot"].forEach(v => c.style.removeProperty(v));
-    c.querySelectorAll(".tampon").forEach(m => m.style.setProperty("--o", 0));
-    if (dist < 8) ouvrirProfil();
+    c.querySelectorAll(".tampon").forEach(m => m.style.removeProperty("--o"));
+    if (!annule && Math.hypot(dx, e.clientY - y) < 8) ouvrirProfil();
   };
-  paquet.addEventListener("pointerup", lacher);
+  paquet.addEventListener("pointerup", e => lacher(e));
   paquet.addEventListener("pointercancel", e => lacher(e, true));
   paquet.addEventListener("keydown", e => {
-    if (e.key === "ArrowRight") partir(1); else if (e.key === "ArrowLeft") partir(-1); else if (e.key === "Enter") ouvrirProfil();
+    if (e.target !== paquet) return;
+    if (e.key === "ArrowRight") partir(1); else if (e.key === "ArrowLeft") partir(-1); else if (e.key === "Enter") { e.preventDefault(); ouvrirProfil(); }
   });
-  $("b-oui").onclick = () => partir(1);
-  $("b-non").onclick = () => partir(-1);
-  $("b-voir").onclick = () => ouvrirProfil();
+  $("b-oui").onclick = () => partir(1); $("b-non").onclick = () => partir(-1); $("b-voir").onclick = () => ouvrirProfil();
+  dessiner();
 
-  // Fiche profil (comme sur une appli de rencontre)
-  const profil = $("profil"), voile = $("voile");
-  let dernierFocus = null;
-  const montrer = (el, oui) => { el.classList.toggle("ouvert", oui); el.setAttribute("aria-hidden", !oui); el.inert = !oui; };
+  // La première carte bouge toute seule une fois, pour montrer qu'elle se glisse
+  if (doux) new IntersectionObserver((v, o) => {
+    if (!v[0].isIntersecting) return; o.disconnect();
+    const bouge = (ms, dx) => setTimeout(() => { const c = dessus(); if (touche || !c) return; c.style.setProperty("--dx", `${dx}px`); c.style.setProperty("--rot", `${dx / 12}deg`); }, ms);
+    bouge(500, 46); bouge(1000, -46); bouge(1500, 0);
+  }, { threshold: .6 }).observe(paquet);
+
+  // ---------- Fenêtres ----------
+  let ouverte = null, retour = null;
+  const ouvrir = (el, focus) => { retour = document.activeElement; ouverte = el; el.inert = false; el.scrollTop = 0; el.classList.add("ouvert"); $("voile").classList.add("ouvert"); document.body.classList.add("fige"); $(focus).focus({ preventScroll: true }); };
+  const fermer = () => { if (!ouverte) return; ouverte.classList.remove("ouvert"); ouverte.inert = true; ouverte = null; $("voile").classList.remove("ouvert"); document.body.classList.remove("fige"); (retour?.disabled ? paquet : retour)?.focus?.({ preventScroll: true }); };
   function ouvrirProfil() {
     const s = SITES[pos]; if (!s) return;
-    dernierFocus = document.activeElement;
-    $("p-facade").src = `img/${s.facade}.webp`; $("p-ecran").src = `img/${s.ecran}.webp`; $("p-ecran").alt = `Le site ${s.nom}`;
-    $("p-nom").textContent = s.nom; $("p-lieu").textContent = s.lieu; $("p-bio").textContent = s.bio;
-    $("p-gouts").innerHTML = s.gouts.map(g => `<span>${g}</span>`).join("");
-    $("p-entrer").href = s.url; profil.scrollTop = 0;
-    montrer(profil, true); montrer(voile, true); $("p-fermer").focus({ preventScroll: true });
+    $("p-ecran").src = `img/${s.ecran}.webp`; $("p-ecran").alt = `Le site de ${s.nom}`;
+    $("p-nom").textContent = s.nom; $("p-lieu").textContent = s.type; $("p-bio").textContent = s.bio; $("p-entrer").href = s.url;
+    ouvrir($("profil"), "p-fermer");
   }
-  const fermerProfil = () => { montrer(profil, false); montrer(voile, false); dernierFocus?.focus?.({ preventScroll: true }); };
-  $("p-fermer").onclick = fermerProfil; voile.onclick = fermerProfil;
-  $("p-aime").onclick = () => { fermerProfil(); setTimeout(() => partir(1), 250); };
-  $("p-bof").onclick = () => { fermerProfil(); setTimeout(() => partir(-1), 250); };
-
-  // « C'est un match ! » avec des cœurs qui montent
-  const match = $("match");
   function ouvrirMatch(s) {
-    $("m-texte").textContent = `Toi et ${s.nom}, vous vous plaisez. Ton commerce mérite un site comme ça.`;
-    $("m-img").src = `img/${s.facade}.webp`; $("m-img").alt = s.nom; $("m-visiter").href = s.url;
-    match.querySelectorAll(".coeur").forEach(c => c.remove());
-    for (let i = 0; i < 18; i++) {
-      const c = document.createElement("span"); c.className = "coeur"; c.textContent = ["❤️", "💛", "💙"][i % 3];
-      c.style.cssText = `left:${Math.random() * 100}%;--t:${18 + Math.random() * 26}px;--d:${2.4 + Math.random() * 2}s;--a:${Math.random() * .8}s;--x:${(Math.random() - .5) * 120}px;--rr:${(Math.random() - .5) * 90}deg`;
-      match.appendChild(c);
-    }
-    dernierFocus = document.activeElement;
-    montrer(match, true); $("m-continuer").focus({ preventScroll: true });
+    $("m-img").src = `img/${s.facade}.webp`; $("m-visiter").href = s.url;
+    $("m-texte").textContent = `Je peux faire ton site dans le style de ${s.nom}.`;
+    $("m-meme").onclick = () => versFormulaire(s);
+    ouvrir($("match"), "m-meme");
   }
-  const fermerMatch = () => { montrer(match, false); paquet.focus({ preventScroll: true }); };
-  $("m-continuer").onclick = fermerMatch;
-  addEventListener("keydown", e => { if (e.key === "Escape") { if (match.classList.contains("ouvert")) fermerMatch(); else if (profil.classList.contains("ouvert")) fermerProfil(); } });
-
-  [profil, voile, match].forEach(el => el.inert = true);
-  dessiner();
+  // Retour au formulaire, avec le style aimé déjà retenu
+  function versFormulaire(s) {
+    if (s) { styleAime = s.nom; if (!choisi && !champ.value.trim()) changerMetier(s.metier); }
+    fermer();
+    glisser(Math.max(0, $("formulaire").getBoundingClientRect().top + scrollY - 90), () => champ.focus({ preventScroll: true }));
+  }
+  $("p-fermer").onclick = $("m-continuer").onclick = $("voile").onclick = fermer;
+  $("p-aime").onclick = () => { fermer(); setTimeout(() => partir(1), 250); };
+  addEventListener("keydown", e => { if (e.key === "Escape") fermer(); });
 }
 </script>
 </body>
